@@ -1,0 +1,198 @@
+# Rahid Iqbal - Portfolio
+
+A modern, responsive developer portfolio built with Next.js and React showcasing projects, skills, and experience as a junior MERN stack developer.
+
+## ✨ Features
+
+- **Modern Design** - Dark theme with emerald accent color and smooth animations
+- **Fully Responsive** - Mobile-first design with hamburger menu for smaller screens
+- **Smooth Navigation** - Sticky navbar with smooth scroll anchors to different sections
+- **Project Showcase** - Featured projects with tech stack, descriptions, and links
+- **Contact Form** - Integrated contact section with multiple communication channels
+- **Performance Optimized** - Built with Next.js 16 for optimal performance and SEO
+- **Accessible** - Semantic HTML and proper ARIA attributes for accessibility
+
+## 📋 Sections
+
+- **Hero** - Welcome section with call-to-action buttons and social links
+- **About** - Professional bio and key highlights
+- **Skills** - Organized skill categories (Frontend, Backend, Database, Other)
+- **Experience** - Work history and professional timeline
+- **Projects** - Detailed project cards with technology stacks
+- **Education** - Educational background
+- **Contact** - Contact form and direct communication options
+- **Footer** - Copyright information
+
+## 🛠️ Tech Stack
+
+- **Framework** - Next.js 16 with App Router
+- **UI Library** - React 19
+- **Styling** - Tailwind CSS v4
+- **Components** - shadcn/ui
+- **Icons** - Lucide React
+- **Font** - Inter (Google Fonts)
+- **Package Manager** - pnpm
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- pnpm (or npm/yarn)
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone <repository-url>
+cd portfolio
+```
+
+2. Install dependencies:
+
+```bash
+pnpm install
+```
+
+3. Run the development server:
+
+```bash
+pnpm dev
+```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser to see the portfolio.
+
+## 📝 Customization
+
+### Update Personal Information
+
+Edit the component files to customize content:
+
+- **Hero Section** - `/components/hero.tsx` - Name, tagline, CTA buttons
+- **About Section** - `/components/about.tsx` - Bio and professional summary
+- **Skills** - `/components/skills.tsx` - Add/remove skills by category
+- **Experience** - `/components/experience.tsx` - Work history entries
+- **Projects** - `/components/projects.tsx` - Featured projects and demos
+- **Education** - `/components/education.tsx` - Educational qualifications
+- **Contact** - `/components/contact.tsx` - Contact information and form
+
+### Customize Colors
+
+Update the color scheme in `/app/globals.css`:
+
+```css
+--background: #0f1419;
+--foreground: #f5f5f5;
+--accent: #10b981;
+--card: #1a1f2e;
+--border: #27303f;
+--muted: #374151;
+```
+
+### Add or Update Projects
+
+In `/components/projects.tsx`, add new project objects to the `projects` array:
+
+```typescript
+{
+  title: 'Your Project',
+  description: 'Project description',
+  image: '/projects/your-project.png',
+  tech: ['React', 'Node.js', 'MongoDB'],
+  demo: 'https://your-demo.com',
+  github: 'https://github.com/yourname/project',
+}
+```
+
+### Update Social Links
+
+Update social media links in:
+
+- `/components/hero.tsx` - Social icons in hero section
+- `/components/contact.tsx` - Social contact options
+
+## 🎨 Design Features
+
+- **Dark Theme** - Easy on the eyes with professional appearance
+- **Emerald Accent** - Primary accent color (#10b981) for CTAs and highlights
+- **Smooth Animations** - Fade-in and slide-up effects on page load
+- **Mobile Menu** - Hamburger menu for seamless mobile navigation
+- **Semantic HTML** - Proper heading hierarchy and ARIA labels for accessibility
+
+## 🔧 Development
+
+### Project Structure
+
+```
+/app
+  /globals.css         # Global styles and theme
+  /layout.tsx          # Root layout
+  /page.tsx            # Home page
+
+/components
+  /navbar.tsx          # Navigation bar
+  /hero.tsx            # Hero section
+  /about.tsx           # About section
+  /skills.tsx          # Skills showcase
+  /experience.tsx      # Work experience
+  /projects.tsx        # Project showcase
+  /education.tsx       # Education section
+  /contact.tsx         # Contact section
+  /footer.tsx          # Footer
+
+/public                # Static assets
+/lib
+  /utils.ts            # Utility functions
+```
+
+### Build for Production
+
+```bash
+pnpm build
+pnpm start
+```
+
+## 🚀 Deployment
+
+### Deploy to Vercel (Recommended)
+
+1. Push your code to GitHub
+2. Visit [vercel.com](https://vercel.com) and connect your repository
+3. Vercel will automatically deploy on every push
+4. Configure custom domain in Vercel project settings
+
+### Deploy to Other Platforms
+
+The portfolio can also be deployed to:
+
+- Netlify
+- AWS Amplify
+- GitHub Pages (with static export)
+- Self-hosted servers
+
+## 📱 Responsive Design
+
+The portfolio is designed mobile-first and optimized for:
+
+- **Mobile** (320px - 768px) - Hamburger menu, stacked layout
+- **Tablet** (768px - 1024px) - Enhanced spacing and typography
+- **Desktop** (1024px+) - Full-featured layout with sidebar nav
+
+## 🔗 Links
+
+- **LinkedIn** - [linkedin.com/in/rahid-iqbal](https://linkedin.com/in/rahid-iqbal)
+- **GitHub** - [github.com/RahidMalik](https://github.com/RahidMalik)
+- **Email** - [contact@rahidiqbal.com](mailto:contact@rahidiqbal.com)
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+## 🤝 Contributing
+
+Feel free to fork this project and use it as a template for your own portfolio. Contributions and suggestions are welcome!
+
+---
+
+Built with ❤️ using Next.js and React

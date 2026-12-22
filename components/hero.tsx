@@ -19,11 +19,12 @@ export default function Hero() {
               <span className="text-accent">Rahid Malik</span>
             </h1>
             <p className="text-xl sm:text-2xl text-muted-foreground mb-6">
-              Junior MERN Stack Developer (MERN / Next.js)
+              Full-Stack Engineer
             </p>
             <p className="text-base sm:text-lg text-foreground/80 max-w-2xl leading-relaxed">
-              Building full-stack web apps with React, Next.js, and Node.js —
-              authentication, payments, realtime dashboards, and REST APIs.
+              I build and ship production web and mobile products with React,
+              Next.js, Node.js, and TypeScript — including live eSIM platforms
+              serving users across multiple countries.
             </p>
           </div>
 
@@ -48,8 +49,8 @@ export default function Hero() {
               className="border-border text-foreground hover:bg-card"
             >
               <a
-                href="/Rahid_Malik_CV.pdf"
-                download="Rahid_Malik_CV.pdf"
+                href="/Rahid_Iqbal_FullStack_Engineer.pdf"
+                download="Rahid_Iqbal_FullStack_Engineer.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >

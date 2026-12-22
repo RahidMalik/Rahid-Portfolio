@@ -1,25 +1,26 @@
 export default function Experience() {
   const experiences = [
     {
-      title: 'MERN Stack Developer',
-      company: 'Future in Technology',
+      title: 'Full Stack Developer & React Native',
+      company: 'Nova Bridge',
       location: 'Rawalpindi',
-      period: 'Jul 2025 – Present',
+      period: '2026 – Present',
       description: [
-        'Built responsive front-end interfaces connected to back-end services in a distributed team',
-        'Refactored legacy code to improve responsiveness and cross-platform performance',
-        'Built scalable APIs to keep data in sync and reduce latency',
+        'Built Flybytes and fiGO, live eSIM platforms used by thousands of customers across Greece, Saudi Arabia, Pakistan, and other countries',
+        'Developed React Native mobile apps with Node.js, Express, MongoDB, and Stripe payment integrations',
+        'Designed wallet, rewards, referral, coupon, watch-to-earn, and admin analytics systems',
+        'Owned features end to end across API design, React interfaces, payments, production debugging, and deployment',
       ],
     },
     {
-      title: 'MERN Stack Developer (Intern)',
-      company: 'MERN Stack Projects',
+      title: 'MERN Stack Developer',
+      company: 'Future in Technology',
       location: 'Rawalpindi',
-      period: 'Jun 2025 – Present',
+      period: 'Jul 2024 – Present',
       description: [
-        'Gained hands-on experience building real-world applications',
-        'Followed professional coding standards and best practices',
-        'Collaborated with team members on various projects',
+        'Built scalable APIs, responsive React interfaces, and real-time application features in a distributed team',
+        'Refactored legacy code to improve application responsiveness and cross-platform performance',
+        'Started as a MERN Stack intern in Jun 2024, building real-world applications and following professional engineering practices',
       ],
     },
   ]

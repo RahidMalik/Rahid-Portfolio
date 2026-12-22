@@ -12,16 +12,19 @@ export default function Education() {
 
             <div>
               <h3 className="text-xl font-semibold text-foreground">
-                FSc (Intermediate)
+                PMAS-Arid Agriculture University
               </h3>
               <p className="text-accent text-sm">
-                BISE Rawalpindi Board
+                Rawalpindi
               </p>
               <p className="text-muted-foreground text-sm">
-                Al-Falah Model Education System, Attock / Pindi Gheb
+                ICS (Intermediate) — BISE Rawalpindi Board
               </p>
               <p className="text-xs text-muted-foreground mt-1">
-                Aug 2022 – May 2024
+                Aug 2021 – May 2023
+              </p>
+              <p className="text-muted-foreground text-sm mt-3">
+                Al-Falah Model Education System, Attock / Pindi Gheb
               </p>
             </div>
           </div>

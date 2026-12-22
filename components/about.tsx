@@ -9,34 +9,34 @@ export default function About() {
 
           <div className="space-y-6 text-foreground/80 leading-relaxed">
             <p>
-              I&apos;m a Junior MERN Stack Developer with hands-on experience building MERN and Next.js applications. Over the past few months, I&apos;ve developed expertise in:
+              I&apos;m a Full-Stack Engineer with hands-on experience delivering production web and mobile applications from architecture and API design through deployment and debugging.
             </p>
 
             <ul className="space-y-2 text-foreground/70">
               <li className="flex gap-3">
                 <span className="text-accent">✓</span>
-                <span>Full-stack application development with React, Next.js, Node.js, and Express</span>
+                <span>Production React, Next.js, React Native, Node.js, Express, and NestJS applications</span>
               </li>
               <li className="flex gap-3">
                 <span className="text-accent">✓</span>
-                <span>Database management with MongoDB, PostgreSQL, and Supabase</span>
+                <span>MongoDB, PostgreSQL, Prisma, Redis, Supabase, and aggregation-based analytics</span>
               </li>
               <li className="flex gap-3">
                 <span className="text-accent">✓</span>
-                <span>Authentication, payments, and real-time features</span>
+                <span>Stripe payments, wallet systems, authentication, referrals, webhooks, and real-time features</span>
               </li>
               <li className="flex gap-3">
                 <span className="text-accent">✓</span>
-                <span>Responsive UI design with Tailwind CSS and shadcn/ui</span>
+                <span>Responsive, polished interfaces with Tailwind CSS, shadcn/ui, and Material UI</span>
               </li>
               <li className="flex gap-3">
                 <span className="text-accent">✓</span>
-                <span>Quick to pick up new tools and technologies</span>
+                <span>End-to-end ownership of features in remote, distributed product teams</span>
               </li>
             </ul>
 
             <p>
-              I&apos;m looking to grow as part of a product engineering team where I can contribute to building scalable web applications and learn from experienced developers.
+              I&apos;ve shipped two live eSIM platforms used by thousands of customers across Greece, Saudi Arabia, Pakistan, and other countries.
             </p>
           </div>
         </div>

@@ -1,7 +1,32 @@
-import { ExternalLink, Code2 } from "lucide-react";
-
 export default function Projects() {
   const projects = [
+    {
+      title: "Flybytes",
+      subtitle: "Pay-As-You-Go eSIM Platform",
+      description:
+        "Built a wallet-based eSIM platform with Stripe top-ups, server-enforced balance and VAT limits, referral rewards, MongoDB-backed rate limiting, and React admin tools for wallet, referral, and manual award management.",
+      tech: ["React Native", "Node.js", "Express", "MongoDB", "Stripe"],
+      github: "#",
+      live: "#",
+    },
+    {
+      title: "fiGO",
+      subtitle: "Package-Based eSIM Platform",
+      description:
+        "Built a package-based eSIM purchase flow with country, duration, data-cap selection, Stripe checkout, points discounts, referrals, order management, and React admin dashboards.",
+      tech: ["React Native", "Node.js", "Express", "MongoDB", "Stripe"],
+      github: "#",
+      live: "#",
+    },
+    {
+      title: "fiGO WhatsApp eSIM Bot",
+      subtitle: "WhatsApp Commerce Bot",
+      description:
+        "Developed a NestJS and Prisma WhatsApp chatbot that lets customers browse, buy, and manage fiGO eSIM bundles directly in chat, with a React admin panel and Docker Compose monorepo setup.",
+      tech: ["NestJS", "Prisma", "WhatsApp API", "Docker", "React"],
+      github: "#",
+      live: "#",
+    },
     {
       title: "ThriftySteps",
       subtitle: "MERN E-commerce Platform",
@@ -26,6 +51,24 @@ export default function Projects() {
       description:
         "Full restaurant website with filterable digital menu featuring 40+ items across 7 categories with images and pricing. Includes Chef&apos;s Pick highlights, responsive dark-themed UI, and reservations flow with direct-call and WhatsApp integration.",
       tech: ["Next.js", "React", "Tailwind CSS", "WhatsApp API"],
+      github: "#",
+      live: "#",
+    },
+    {
+      title: "OSHI",
+      subtitle: "Cross-Platform Dropshipping App",
+      description:
+        "Built a Flutter application for the HHC dropshipping model with supplier and distributor workflows, product catalogs, inventory tracking, order dispatch, and role-based experiences.",
+      tech: ["Flutter", "Dart", "REST APIs"],
+      github: "#",
+      live: "#",
+    },
+    {
+      title: "Attendance Tracking App",
+      subtitle: "React Native Mobile App",
+      description:
+        "Built a mobile attendance solution with real-time check-in and check-out tracking, timestamps, and activity logs for operational record keeping.",
+      tech: ["React Native", "Node.js", "REST APIs"],
       github: "#",
       live: "#",
     },

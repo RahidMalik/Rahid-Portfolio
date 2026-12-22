@@ -2,19 +2,19 @@ export default function Skills() {
   const skillGroups = [
     {
       category: 'Frontend',
-      skills: ['React', 'Next.js', 'Tailwind CSS', 'shadcn/ui', 'TypeScript'],
+      skills: ['React', 'Next.js', 'React Native', 'Flutter', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'shadcn/ui', 'Material UI'],
     },
     {
       category: 'Backend',
-      skills: ['Node.js', 'Express.js', 'REST APIs', 'Next.js API Routes'],
+      skills: ['Node.js', 'Express.js', 'NestJS', 'REST APIs', 'Next.js API Routes', 'Socket.IO', 'Webhooks', 'Authentication'],
     },
     {
       category: 'Database',
-      skills: ['MongoDB', 'PostgreSQL', 'Supabase', 'MySQL'],
+      skills: ['MongoDB', 'PostgreSQL', 'Prisma', 'Redis', 'Supabase', 'MySQL', 'SQLite'],
     },
     {
       category: 'Other',
-      skills: ['TypeScript', 'Stripe', 'Cloudinary', 'Git'],
+      skills: ['Stripe', 'Meta WhatsApp API', 'Docker', 'Cloudinary', 'Git', 'GitHub', 'Claude Code', 'Cursor'],
     },
   ]
 
